@@ -1,0 +1,47 @@
+body {
+    background-color: #774252;
+    text-align: center;
+    font-family: Arial;
+}
+
+h1 {
+    color: rgb(92, 67, 133);
+}
+h2 {
+    color: rgb(110, 92, 175);
+}
+ }
+button {
+   
+            background: linear-gradient(135deg, #df9fd6, #48206d);
+            color: rgb(52, 17, 63);
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+    
+        /* efeito quando passa o mouse */
+        button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 15px rgba(187, 62, 53, 0.349);
+        }
+    
+        /* quando clica */
+        button:active {
+            transform: scale(0.95);
+        }
+                 img {
+                     width: 150px;
+                     height: 150px;
+                     object-fit: cover;
+                     /* ajusta sem deformar */
+                     border-radius: 50%;
+                     /* borda redonda */
+                     border: 3px solid #6343bd;
+                     /* borda bonita */
+                     margin-top: 20px;
